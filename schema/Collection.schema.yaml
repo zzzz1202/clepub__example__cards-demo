@@ -1,0 +1,7 @@
+$import:
+  InstanceCard: InstanceCard
+
+# 所收集的一组卡牌。
+收集 / Collection:
+  $array:
+    $ref: InstanceCard.InstanceCard

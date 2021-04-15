@@ -1,0 +1,14 @@
+$define:
+  InstanceCard:
+    # 易收集与检索的转化案例卡牌。
+    案例卡牌 / InstanceCard:
+      链接 / link: uri
+      标签 / tags:
+        $array: string
+
+      转化人员 / marketer: string
+      学员昵称 / studentNickname: string
+      分数 / score: number
+
+      解决的矛盾点 / problemSolved: string
+      亮点 / sellingPoint: string

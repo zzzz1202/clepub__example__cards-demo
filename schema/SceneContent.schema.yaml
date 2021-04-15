@@ -1,0 +1,51 @@
+$define:
+  Search:
+    # 可配置的卡牌搜索页面。
+    搜索 / Search:
+      标题 / title: string
+
+  ShowCollection:
+    展示收集 / ShowCollection: string
+
+  SearchInstanceCard:
+    搜索案例卡牌 / SearchInstanceCard:
+      标题 / title: string
+      标签组 / tagGroups:
+        $array:
+          名称 / name: string
+          标签 / tags: { $array: string }
+
+  (call):
+    (call): string
+
+  (jump):
+    (jump): string
+
+  (label):
+    (label): string
+
+  (set):
+    (set): string
+
+  (get):
+    (get): string
+
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+
+  Content:
+    $union:
+      - $ref: Search
+      - $ref: ShowCollection
+      - $ref: SearchInstanceCard
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (set)
+      - $ref: (get)
+      - $ref: (match)

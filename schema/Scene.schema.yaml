@@ -1,0 +1,7 @@
+$import:
+  SceneContent: SceneContent
+
+场景 / Scene:
+  内容 / contents:
+    $array:
+      $ref: SceneContent.Content
