@@ -1,6 +1,6 @@
 {
-  "name": "Cards-demo",
-  "description": "Cards-demo",
+  "name": "卡牌系统示例",
+  "description": "cards demo",
   "version": "v0.0.1",
   "system": {
     "name": "Cards",
