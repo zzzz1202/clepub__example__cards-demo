@@ -4,7 +4,7 @@
   "version": "v0.0.1",
   "system": {
     "name": "Cards",
-    "url": "https://cards-cleword-explore.test.oc.forchange.cn/#/system"
+    "url": "https://cards-cleword-explore.prod.oc.forchange.cn/#/system"
   },
   "main": "开始",
   "input": "src",
