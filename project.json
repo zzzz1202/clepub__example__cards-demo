@@ -1,13 +1,14 @@
 {
-  "name": "卡牌系统示例",
+  "name": "转化宝典案例",
   "description": "cards demo",
-  "version": "v0.0.1",
+  "version": "0.0.1",
+  "main": "开始",
+  "input": "src",
+  "output": "out",
+  "schema": "schema",
   "system": {
     "name": "Cards",
     "url": "https://cards-cleword-explore.prod.oc.forchange.cn/#/system"
   },
-  "main": "开始",
-  "input": "src",
-  "output": "out",
-  "schema": "schema"
+  "cover": "https://static.cleword.cn/uploads/a00f5ed4/cPLkvsHZX9fExGEwX6Ee5.webp.jpg"
 }
